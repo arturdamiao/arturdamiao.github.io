@@ -2,7 +2,12 @@
 title: Publications
 ---
 
-## Publications in English <img src="https://flagpedia.net/data/flags/h160/gb.webp"height="15">
+## Publications in English <img src="https://flagpedia.net/data/flags/h160/gb.webp" height="15">
+
+### Working Papers
+
+- **Damião, A.** (2026). *Incentive asymmetry and police discretion: Brazil's 2006 Drug Law and the reclassification of drug records in São Paulo*. Working Paper.
+  [{{< fa file-pdf >}} PDF](damiao-2026-drug-law.pdf){target="_blank"}
 
 
 ## Publications in Portuguese  <img src="https://flagpedia.net/data/flags/h160/br.webp" height="17">
